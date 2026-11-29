@@ -1,0 +1,8 @@
+BiteVoyage SOLITAIRE Royal Collection V1.0
+Original dependency-free static card game; no external game engine or card art license required.
+Deploy all files (including icons folder and .nojekyll) in repository root of yesafrica-byte/bitevoyage-solitaire, branch main. Enable Pages / (root).
+index.html = standalone game (also embeds with ?embed=1); install.html = install guide.
+Blogger HTML is separate in the release. It embeds index.html, listens to height messages, and contains exactly four manual responsive ads. Game standalone/PWA does not contain ads.
+Rules: Klondike draw 1/3, unlimited stock recycling, foundation back to tableau allowed. Spider 1/2/4 suits, same-suit descending runs movable, no empty column when dealing. FreeCell alternating descending runs with standard free-space capacity. Pyramid exposed cards and waste, sum 13 or single K, one stock pass. TriPeaks +/-1 including A-K wrap.
+Daily layout seed: Asia/Seoul date + mode + option. Random/daily layouts are NOT guaranteed solvable. Hints show legal moves, not a solution. Safe auto-foundation available in Klondike/FreeCell only. Recent 500 undo snapshots in current session; storage quota may reduce saved history to 60 per mode. Winning locks current game; restart uses same deal and counts as new attempt. Local statistics are starts, completions, streak, best time; abandonment resets streak after a move. No real money, no multiplayer.
+Desktop native drag/drop; touch devices use tap-select and tap destination. PWA install and offline depend on successful service worker cache and device browser. Reduced-motion setting disables animation. No remote data collection by game itself; Blogger advertisements separately managed.
