@@ -1,0 +1,9 @@
+#bv-solitaire-blog #solitaire-play{scroll-margin-top:var(--bv-offset,88px)}
+#bv-solitaire-blog .bv-install-panel{background:linear-gradient(135deg,#eef6ef,#fffaf0);border:1px solid #b7cbbd;padding:clamp(16px,4vw,26px);margin:18px 0;border-radius:20px}
+#bv-solitaire-blog .bv-install-panel .bv-install img{width:76px;height:76px;box-shadow:0 4px 12px #123c3226}
+#bv-solitaire-blog .bv-install-panel .bv-actions{margin:15px 0;gap:12px}
+#bv-solitaire-blog .bv-faq{margin:18px 0;padding:clamp(16px,4vw,24px);border:1px solid #dbe3ea;border-radius:20px;background:#fff}
+#bv-solitaire-blog .bv-faq details{padding:12px;border:1px solid #dbe3ea;border-radius:12px;margin:8px 0;background:#f7faf8}
+#bv-solitaire-blog .bv-faq summary{color:#173e32;line-height:1.5}
+#bv-solitaire-blog .bv-ad{min-height:100px}
+@media(max-width:480px){#bv-solitaire-blog .bv-install-panel .bv-actions .bv-cta{width:100%}}
